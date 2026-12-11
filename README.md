@@ -1,5 +1,5 @@
 Hey, I'm Ken👋
-Software QA Engineer focused mainly on Automation Testing. I build and maintain automated tests that ensure software is reliable, high quality and behaves as expected across web and mobile platforms.
+Software QA Engineer focused mainly on Automation and Manual Testing. I build and maintain automated tests that ensure software is reliable, high quality and behaves as expected across web and mobile platforms.
 
 
 ---
